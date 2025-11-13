@@ -1,0 +1,20 @@
+# Core Python packages
+streamlit
+pandas
+numpy
+requests
+python-dotenv
+
+# Type hints and data validation
+pydantic
+
+# LangChain and LangGraph for AI agents
+langchain-openai
+langchain-core
+langgraph
+
+# OpenAI API
+openai
+
+# Note: The following modules are built-in to Python and don't need to be installed:
+# datetime, typing, json, re, sys, os, operator, time
